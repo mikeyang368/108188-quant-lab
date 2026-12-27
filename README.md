@@ -13,6 +13,7 @@
 | **官方研报门户** | https://www.108188.xyz | 深度实证研报、证伪档案、每周五 17:00 量化周报 |
 | **云端透明模拟实盘看板** | https://etf.108188.xyz | `510300 vs MA20` 大盘红绿灯 · LOF/QDII 套利雷达 · 宽基放量托底 · 中线四象限（账本 A/B/C1/C2）与 5 年交互回测曲线 |
 | **YouTube 深度视频** | https://www.youtube.com/channel/UCg9iP7-Ph4ls2wd3s6BfWRA | 策略打假、微观结构拆解与 5 年样本外实证讲解 |
+| **X (Twitter)** | https://x.com/mike17188260 | 中英双语量化实证 Thread、市场微观结构图表与周度资金流简报 |
 | **策略验真讨论区** | https://github.com/mikeyang368/108188-quant-lab/discussions | 欢迎发帖点菜：贴出你想让我们用历史数据检验的策略逻辑或疑问 |
 
 ---
